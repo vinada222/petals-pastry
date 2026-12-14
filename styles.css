@@ -3568,7 +3568,7 @@ html {
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 40px;
   font-family: 'Lexend', sans-serif;
   font-size: 18px;
   font-weight: 600;
