@@ -17,153 +17,154 @@
 </head>
 <body>
 
-<nav id="navbar">
+<header id="site-header">
+  <div class="site-header-inner">
+    <a href="index.html" class="site-brand"><img src="images/PETALS N PATRY LOGO.png" alt="Petals n Pastry Logo" class="site-brand-logo"></a>
 
-  <!-- MOBILE NAVBAR-->
-  <div id="mobile-navbar">
-    <button id="hamburger-btn" aria-label="Open menu">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-    <a href="index.html#home" id="mobile-logo-link" aria-label="Go to homepage">
-  <img src="pastel logo.png" alt="Petals n Pastry" id="mobile-logo-img">
-</a>
-    <div id="mobile-icons">
-      <a href="#" id="mobile-search-btn"><i class="fa-solid fa-magnifying-glass"></i></a>
-      <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
-      <a href="profile.html"><i class="fa-solid fa-user"></i></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html#pastries-section">Pastries</a>
+      <a href="index.html#flowers-section">Flowers</a>
+      <a href="profile.html">Orders</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <div class="site-header-actions">
+      <a href="login.html" id="nav-account-btn" aria-label="Account" title="Account">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </a>
+      <a href="cart.html" id="nav-bag-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span>Bag</span>
+        <span id="nav-bag-count-wrap">(<span id="nav-bag-count">0</span>)</span>
+      </a>
+      <button type="button" id="site-menu-btn" aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
     </div>
   </div>
 
-    <!-- DESKTOP NAVBAR -->
-<div id="nav-logo">
-  <a href="index.html">
-    <img src="images/PETALS N PATRY LOGO.png" alt="Petals n Pastry Logo">
-  </a>
-</div>
+  <nav id="site-mobile-nav" aria-label="Mobile Navigation">
+    <a href="index.html#pastries-section">Pastries</a>
+    <a href="index.html#flowers-section">Flowers</a>
+    <a href="profile.html">Orders</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+<!--Login-->
+<div id="login">
+    <div id="login-hero">
+        <img src="images/floral bg.png" alt="">
+        <div class="login-container">
+            <div id="login-card">
+                <div class="login-card-head">
+                    <h2>Login</h2>
+                    <p class="login-subtitle">Sign in to view your bag and orders.</p>
+                </div>
 
-  <ul id="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="index.html#menu-products">Menu</a></li>
-    <li><a href="index.html#about-us">About Us</a></li>
-    <li><a href="index.html#contact">Contact</a></li>
-  </ul>
+                <div class="login-part">
+                    <label for="login-email">EMAIL</label>
+                    <input type="email" id="login-email" autocomplete="email" placeholder="">
+                </div>
 
-  <div id="nav-icons">
-    <div id="search-inline">
-      <i class="fa-solid fa-magnifying-glass"></i>
-      <input type="text" placeholder="SEARCH..." id="search-input" autocomplete="off">
-      <button id="close-search">✕</button>
-    </div>
-    <a href="#" id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></a>
-    <a href="profile.html"><i class="fa-solid fa-user"></i></a>
-    <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
-    <div id="search-results"></div>
-  </div>
-</nav>
+                <div class="password-part">
+                    <label for="login-password">PASSWORD</label>
+                    <input type="password" id="login-password" autocomplete="current-password" placeholder="" minlength="12" required>
+                </div>
 
-<!--mobile search feature-->
-<div id="mobile-search-bar">
-  <input type="text" id="mobile-search-input" placeholder="SEARCH..." autocomplete="off">
-  <button id="mobile-search-close">✕</button>
-</div>
-<div id="mobile-search-results"></div>
+                <button id="sign-in" type="button">SIGN IN</button>
+                <p id="login-error" class="auth-feedback auth-feedback-error" style="display:none;">Invalid email or password</p>
 
-<!-- DRAWER — outside nav -->
-<div id="mobile-drawer-overlay"></div>
-<div id="mobile-drawer">
-  <button id="drawer-close-btn" aria-label="Close menu">✕</button>
-  <ul id="drawer-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="index.html#menu-products">Menu</a></li>
-    <li><a href="index.html#about-us">About Us</a></li>
-    <li><a href="index.html#contact">Contact</a></li>
-  </ul>
-</div>
-    <!--Login-->
-    <div id="login">
-        <div id="login-hero">
-            <img src="images/floral bg.png">
-        <div id="login-card">
-            <h2>Login</h2>
-
-            <div class="login-part">
-                <label>EMAIL</label>
-                <input type="email" id= "login-email" placeholder="">
-        </div>
-            <div class="password-part">
-                <label>PASSWORD</label>
-                <input type="password" id= "login-password" placeholder="" minlength="12" required>
-        </div>
-
-        <button id="sign-in">SIGN IN</button>
-        <p id="login-error" style="display:none; color:red; font-size:0.75rem; text-align: right;">Invalid email or password</p>
-
-        <div id="login-links">
-            <a href="#" id="forgot-pw-btn">Forgot your password?</a>
-            <a href="register.html">Create Account</a>
-        </div>
-        </div>
-
-        <div id="brand-est">
-            <img src="images/brand est.png">
-        </div>
-    </div>
- 
-    <!--Forms/Footer Portion-->
-    <div id="sub-footer">
-    <div id="categories">
-        <h2 class="lexend-font">Categories</h2>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#menu-products">Menu</a></li>
-            <li><a href="#about-us">About Us</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </div>
-
-    <span id="contact"></span>
-    <div id="contact-info">
-        <ul>
-        <h2 class="lexend-font">Contact</h2>
-        <li>Address: Cebu City, Philippines</li>
-        <li>Telephone: +63 111 143 6767</li>
-        <li>Email: petalsnpastries@cit.edu</li>
-        </ul>
-    </div>
-
-    <div id="contact-form">
-        <h2 class="lexend-font">Contact Form</h2>
-        <form class="contact-form">
-            <input type="text" placeholder="Name" required>
-            <input type="tel" placeholder="Phone no." required>
-            <div class="textarea-container">
-                <textarea placeholder="Message" rows="5"></textarea>
+                <div id="login-links" class="login-links-split">
+                    <a href="#" id="forgot-pw-btn">Forgot password?</a>
+                    <a href="register.html">Create Account</a>
+                </div>
             </div>
-            <button type="submit">Submit</button>
-        </form>
+
+            <div id="brand-est">
+                <img src="images/brand est.png" alt="Petals & Pastry">
+            </div>
+        </div>
     </div>
 </div>
-    <!--footer-->
-    <div id="footer">
-        <footer>
-        <h6>© 2026 Petals & Pastry. All rights reserved.</h6>
-    </footer>
-</div>
+ 
+    <!--Footer Portion-->
+    <footer id="contact" class="site-footer">
+        <div class="site-footer-inner">
+            <div class="site-footer-grid">
+                <div class="site-footer-col-brand">
+                    <p class="site-footer-brand">Petals &amp; Pastry</p>
+                    <p class="site-footer-tagline">
+                        Hand-baked cookies and bespoke floral arrangements crafted daily in Cebu City.
+                    </p>
+                    <ul class="site-footer-contact-list">
+                        <li>
+                            <svg class="site-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Cebu City, Philippines</span>
+                        </li>
+                        <li>
+                            <svg class="site-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <a href="tel:+631111436767" class="site-footer-phone">+63 111 143 6767</a>
+                        </li>
+                        <li>
+                            <svg class="site-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <a href="mailto:petalsnpastries@cit.edu">petalsnpastries@cit.edu</a>
+                        </li>
+                        <li>
+                            <svg class="site-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                            <a href="https://www.instagram.com/petalsnpastry_ceb" target="_blank" rel="noopener noreferrer">@petalsnpastry_ceb</a>
+                        </li>
+                    </ul>
+                </div>
 
-<div id="forgot-modal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:2000; justify-content:center; align-items:center;">
-  <div style="background:#fff; padding:32px 28px; width:320px; box-shadow:0 4px 24px rgba(0,0,0,0.15);">
-    <h3 style="font-family:'Alice',serif; font-weight:normal; margin-bottom:20px; color:#3a3a3a;">Reset Password</h3>
-    <label style="font-family:'Lexend',sans-serif; font-size:0.75rem; letter-spacing:1px; color:#555;">EMAIL</label>
-    <input type="email" id="reset-email" style="width:100%; border:none; border-bottom:1px solid #aaa; padding:6px 0; font-size:1rem; outline:none; margin-bottom:16px; box-sizing:border-box;">
-    <label style="font-family:'Lexend',sans-serif; font-size:0.75rem; letter-spacing:1px; color:#555;">NEW PASSWORD</label>
-    <input type="password" id="reset-new-pw" style="width:100%; border:none; border-bottom:1px solid #aaa; padding:6px 0; font-size:1rem; outline:none; margin-bottom:20px; box-sizing:border-box;">
-    <p id="reset-error" style="display:none; color:red; font-size:0.75rem; margin-bottom:10px;">Email not found.</p>
-    <p id="reset-success" style="display:none; color:green; font-size:0.75rem; margin-bottom:10px;">Password updated! Redirecting...</p>
-    <div style="display:flex; justify-content:space-between; align-items:center;">
-      <button id="reset-cancel" style="background:none; border:none; font-family:'Lexend',sans-serif; font-size:0.75rem; cursor:pointer; color:#888;">Cancel</button>
-      <button id="reset-submit" style="background:#3a3a3a; color:#fff; border:none; padding:10px 20px; font-family:'Lexend',sans-serif; font-size:0.75rem; cursor:pointer;">RESET</button>
+                <div class="site-footer-col-links">
+                    <h3 class="site-footer-heading">Categories</h3>
+                    <ul class="site-footer-links">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#pastries-section">Our Pastries</a></li>
+                        <li><a href="index.html#flowers-section">Our Flowers</a></li>
+                        <li><a href="profile.html#orders">My Orders</a></li>
+                    </ul>
+                </div>
+
+                <div class="site-footer-col-form">
+                    <h3 class="site-footer-heading">Contact Form</h3>
+                    <form class="site-footer-form contact-form">
+                        <div class="site-footer-input-row">
+                            <input type="text" placeholder="Name" aria-label="Name" required>
+                            <input type="tel" placeholder="Phone no." aria-label="Phone number" required>
+                        </div>
+                        <textarea rows="3" placeholder="Message" aria-label="Message"></textarea>
+                        <div class="site-footer-form-row">
+                            <span id="contact-success" class="site-footer-success" style="display:none;">Message sent successfully!</span>
+                            <button type="submit" class="site-footer-submit">Submit</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="site-footer-bottom">
+                <p>© 2026 Petals &amp; Pastry. All rights reserved.</p>
+                <p>Cebu City, Philippines · Cash on Delivery &amp; GCash</p>
+            </div>
+        </div>
+    </footer>
+
+<div id="forgot-modal" class="forgot-modal-overlay" style="display:none;">
+  <div class="forgot-modal-box">
+    <h3>Reset Password</h3>
+    <div class="login-part">
+      <label for="reset-email">EMAIL</label>
+      <input type="email" id="reset-email">
+    </div>
+    <div class="password-part">
+      <label for="reset-new-pw">NEW PASSWORD</label>
+      <input type="password" id="reset-new-pw" minlength="12">
+    </div>
+    <p id="reset-error" class="auth-feedback auth-feedback-error" style="display:none;">Email not found.</p>
+    <p id="reset-success" class="auth-feedback auth-feedback-success" style="display:none;">Password updated! Redirecting...</p>
+    <div class="forgot-modal-actions">
+      <button type="button" id="reset-cancel">Cancel</button>
+      <button type="button" id="reset-submit">RESET</button>
     </div>
   </div>
 </div>

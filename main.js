@@ -62,107 +62,130 @@ let currentVariant = 'solo (1 pc.)';
 // ===== PRODUCT DATABASE (GLOBAL) =====
 const productDB = {
     'biscoff': {
-        name: "Crunchy Biscoff Cookie (Solo & Box)",
-        
+        name: "Crunchy Biscoff Cookie",
+        shortName: "Crunchy Biscoff",
+        kicker: "Artisan Cookie · Solo & Box of 6",
         desc: "A buttery, crisp cookie packed with rich Biscoff spread and crunchy Biscoff crumbles. Perfect as a solo treat or share-worthy box gift.",
-        
+        tastingNote: "Pairs naturally with hot black coffee, oat lattes, or an afternoon tea box.",
         images: ["images/biscoff.png", "images/biscoff2.png", "images/biscoff3.png", "images/biscoff4.png"],
         variants: [
-            { label: "solo (1 pc.)", price: 30 },
-            { label: "one mini box (6 pcs.)", price: 160 }
+            { label: "Solo (1 pc.)", price: 30, servingNote: "Individually sealed" },
+            { label: "One Mini Box (6 pcs.)", price: 160, servingNote: "Ribboned gift box" }
         ],
-        also: ['matcha', 'chips', 'smores', 'redvelvet']
+        also: ['sunflowers', 'chips', 'redvelvet']
     },
     'matcha': {
         name: "Matcha Cookie with White Chocolate",
-        
+        shortName: "Matcha White Choc",
+        kicker: "Artisan Cookie · Solo & Box of 6",
         desc: "A vibrant, earthy cookie featuring premium ceremonial-grade matcha and velvety white chocolate pools. A sophisticated balance of bittersweet notes and buttery softness in every bite.",
-        
+        tastingNote: "Store airtight at cool room temperature for up to 4 days.",
         images: ["images/matcha.png", "images/matcha2.png", "images/matcha3.png", "images/matcha4.png"],
         variants: [
-            { label: "solo (1 pc.)", price: 30 },
-            { label: "one mini box (6 pcs.)", price: 160 }
+            { label: "Solo (1 pc.)", price: 30, servingNote: "Individually sealed" },
+            { label: "One Mini Box (6 pcs.)", price: 160, servingNote: "Ribboned gift box" }
         ],
-        also: ['biscoff', 'chips', 'smores', 'redvelvet']
+        also: ['orchids', 'biscoff', 'tulips']
     },
     'chips': {
-        name: "Chocolate Chip Cookie (Solo & Box)",
+        name: "Chocolate Chip Cookie",
+        shortName: "Chocolate Chip",
+        kicker: "Artisan Cookie · Solo & Box of 6",
         desc: "A timeless classic featuring a golden, buttery base loaded with melty semi-sweet chocolate chunks and a hint of sea salt. Perfectly crisp edges with a soft, chewy center that feels like home.",
+        tastingNote: "Warm for 15 seconds before serving for melty semi-sweet chocolate pools.",
         images: ["images/chips.png", "images/chip2.png", "images/chip3.png", "images/chip4.png"],
         variants: [
-            { label: "solo (1 pc.)", price: 30 },
-            { label: "one mini box (6 pcs.)", price: 160 }
+            { label: "Solo (1 pc.)", price: 30, servingNote: "Individually sealed" },
+            { label: "One Mini Box (6 pcs.)", price: 160, servingNote: "Ribboned gift box" }
         ],
-        also: ['biscoff', 'matcha', 'smores', 'redvelvet']
+        also: ['roses', 'biscoff', 'matcha']
     },
     'smores': {
-        name: "S'mores Cookie (Solo & Box)",
-        desc: "Gooey marshmallow and rich chocolate in a campfire-inspired cookie.",
+        name: "S'mores Cookie",
+        shortName: "S'mores",
+        kicker: "Artisan Cookie · Solo & Box of 6",
+        desc: "Gooey marshmallow and rich chocolate baked into a thick, campfire-inspired brown-butter cookie with golden graham crunch.",
+        tastingNote: "Best enjoyed slightly warm for a soft, toasted marshmallow center.",
         images: ["images/smores.png", "images/s'mores2.png", "images/s'mores3.png", "images/s'mores4.png"],
         variants: [
-            { label: "solo (1 pc.)", price: 30 },
-            { label: "one mini box (6 pcs.)", price: 160 }
+            { label: "Solo (1 pc.)", price: 30, servingNote: "Individually sealed" },
+            { label: "One Mini Box (6 pcs.)", price: 160, servingNote: "Ribboned gift box" }
         ],
-        also: ['biscoff', 'matcha', 'chips', 'redvelvet']
+        also: ['sunflowers', 'chips', 'redvelvet']
     },
     'redvelvet': {
-        name: "Red Velvet Cookie (Solo & Box)",
-        desc: "A decadent, deep-red cocoa base swirled with creamy white chocolate chips and a hint of tangy sweetness. Velvety smooth and strikingly bold, it’s the ultimate fusion of rich cake flavor and a classic cookie crunch.",
+        name: "Red Velvet Cookie",
+        shortName: "Red Velvet",
+        kicker: "Artisan Cookie · Solo & Box of 6",
+        desc: "A decadent, deep-red cocoa base swirled with creamy white chocolate chips and a hint of tangy sweetness. Velvety smooth and strikingly bold.",
+        tastingNote: "A popular pairing with roses for anniversaries, birthdays, and thank-you gifts.",
         images: ["images/RedVelvet.png", "images/redvelvet2.png", "images/redvelvet3.png", "images/redvelvet4.png"],
         variants: [
-            { label: "solo (1 pc.)", price: 30 },
-            { label: "one mini box (6 pcs.)", price: 160 }
+            { label: "Solo (1 pc.)", price: 30, servingNote: "Individually sealed" },
+            { label: "One Mini Box (6 pcs.)", price: 160, servingNote: "Ribboned gift box" }
         ],
-        also: ['biscoff', 'matcha', 'chips', 'smores']
+        also: ['roses', 'smores', 'chips']
     },
     'roses': {
-        name: "Roses (Stem & Bouquet)",
+        name: "Roses",
+        shortName: "Roses",
+        kicker: "Fresh Florals · Stem & Bouquet",
         desc: "Elegant, hand-picked roses with velvety petals and a delicate fragrance. The perfect floral companion to our sweet treats, available as a single stem or a stunning boxed set.",
+        tastingNote: "Trim stems diagonally by 1 cm and refresh cool water every two days.",
         images: ["images/roses.png", "images/rose2.png", "images/rose3.png", "images/rose4.png"],
         variants: [
-            { label: "single stem", price: 50 },
-            { label: "bouquet (12 pcs.)", price: 500 }
+            { label: "Single Stem", price: 50, servingNote: "Kraft sleeve wrap" },
+            { label: "Bouquet (12 pcs.)", price: 500, servingNote: "Full ribboned wrap" }
         ],
-        also: ['sunflowers', 'tulips', 'orchids']
+        also: ['redvelvet', 'chips', 'tulips']
     },
     'sunflowers': {
-        name: "Sunflowers (Stem & Bouquet)",
+        name: "Sunflowers",
+        shortName: "Sunflowers",
+        kicker: "Fresh Florals · Stem & Bouquet",
         desc: "Bright, sun-drenched blooms with velvet-soft petals and striking dark centers. A bold statement as a single stem or a share-worthy gift box.",
+        tastingNote: "Place in bright indirect light with fresh water filled halfway up the vase.",
         images: ["images/sunflowers.png", "images/sunflower2.png", "images/sunflower3.png", "images/sunflower4.png"],
         variants: [
-            { label: "single stem", price: 100 },
-            { label: "bouquet (6 pcs.)", price: 550 }
+            { label: "Single Stem", price: 100, servingNote: "Kraft sleeve wrap" },
+            { label: "Bouquet (6 pcs.)", price: 550, servingNote: "Full ribboned wrap" }
         ],
-        also: ['roses', 'tulips', 'orchids']
+        also: ['biscoff', 'smores', 'roses']
     },
     'tulips': {
-        name: "Tulips (Stem & Bouquet)",
+        name: "Tulips",
+        shortName: "Tulips",
+        kicker: "Fresh Florals · Stem & Bouquet",
         desc: "Elegant, silk-soft tulips with vibrant, bell-shaped petals and fresh green stems. A graceful solo choice or a share-worthy addition to any gift box.",
+        tastingNote: "Tulips continue to lean toward natural light; rotate vase daily for even posture.",
         images: ["images/tulips.png", "images/tulip2.png", "images/tulip3.png", "images/tulip4.png"],
         variants: [
-            { label: "single stem", price: 70 },
-            { label: "bouquet (10 pcs.)", price: 600 }
+            { label: "Single Stem", price: 70, servingNote: "Kraft sleeve wrap" },
+            { label: "Bouquet (10 pcs.)", price: 600, servingNote: "Full ribboned wrap" }
         ],
-        also: ['roses', 'sunflowers', 'orchids']
+        also: ['matcha', 'roses', 'orchids']
     },
     'orchids': {
         name: "Orchids",
-        desc: "Exotic and graceful, our orchids feature delicate, architectural blooms and a long-lasting, sophisticated charm. A stunning choice as a high-end solo stem or an impressive, share-worthy gift box.",
+        shortName: "Orchids",
+        kicker: "Fresh Florals · Stem & Bouquet",
+        desc: "Exotic and graceful, our orchids feature delicate, architectural blooms and a long-lasting, sophisticated charm. A stunning choice as a high-end solo stem or an impressive gift box.",
+        tastingNote: "Mist lightly and keep away from direct midday heat for extended bloom life.",
         images: ["images/orchids.png", "images/orchids2.png", "images/orchids3.png", "images/orchids4.png"],
         variants: [
-            { label: "single stem", price: 180 },
-            { label: "bouquet (5 pcs.)", price: 800 }
+            { label: "Single Stem", price: 180, servingNote: "Linen sleeve wrap" },
+            { label: "Bouquet (5 pcs.)", price: 800, servingNote: "Atelier presentation" }
         ],
-        also: ['roses', 'sunflowers', 'tulips']
+        also: ['matcha', 'redvelvet', 'tulips']
     }
 };
 
 const productMeta = {
-    'biscoff':    { img: "images/biscoff.png",    label: "Crunchy Biscoff Cookie" },
-    'matcha':     { img: "images/matcha.png",     label: "Matcha Cookie with White Chocolate" },
-    'chips':      { img: "images/chips.png",       label: "Chocolate Chip Cookie" },
-    'smores':     { img: "images/smores.png",      label: "S'mores Cookie" },
-    'redvelvet':  { img: "images/RedVelvet.png",   label: "Red Velvet Cookie" },
+    'biscoff':    { img: "images/biscoff.png",    label: "Crunchy Biscoff" },
+    'matcha':     { img: "images/matcha.png",     label: "Matcha White Choc" },
+    'chips':      { img: "images/chips.png",       label: "Chocolate Chip" },
+    'smores':     { img: "images/smores.png",      label: "S'mores" },
+    'redvelvet':  { img: "images/RedVelvet.png",   label: "Red Velvet" },
     'roses':      { img: "images/roses.png",       label: "Roses" },
     'sunflowers': { img: "images/sunflowers.png",  label: "Sunflowers" },
     'tulips':     { img: "images/tulips.png",      label: "Tulips" },
@@ -353,7 +376,14 @@ function updateCartCount() {
         return sum + item.qty;
     }, 0);
 
-    const cartIcons = Array.from(document.querySelectorAll('a[href="cart.html"], a[href="./cart.html"], a[href="/cart.html"]'));
+    const navBagCount = document.getElementById('nav-bag-count');
+    if (navBagCount) {
+        navBagCount.textContent = String(total);
+    }
+
+    const cartIcons = Array.from(document.querySelectorAll('a[href="cart.html"], a[href="./cart.html"], a[href="/cart.html"]')).filter(function(el) {
+        return el.id !== 'nav-bag-btn';
+    });
 
     cartIcons.forEach(function(cartIcon) {
         let badge = cartIcon.querySelector('.cart-count-badge');
@@ -386,11 +416,32 @@ function updateCartCount() {
 
     document.querySelectorAll('.cart-count-badge').forEach(function(badge) {
         const parentLink = badge.closest('a[href="cart.html"], a[href="./cart.html"], a[href="/cart.html"]');
-        if (!parentLink) {
+        if (!parentLink || parentLink.id === 'nav-bag-btn') {
             badge.remove();
         }
     });
 }
+
+document.addEventListener('DOMContentLoaded', function() {
+    const siteMenuBtn = document.getElementById('site-menu-btn');
+    const siteMobileNav = document.getElementById('site-mobile-nav');
+    if (siteMenuBtn && siteMobileNav) {
+        siteMenuBtn.addEventListener('click', function() {
+            const isOpen = siteMobileNav.classList.toggle('open');
+            siteMenuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            siteMenuBtn.innerHTML = isOpen
+                ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>'
+                : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>';
+        });
+        siteMobileNav.querySelectorAll('a').forEach(function(link) {
+            link.addEventListener('click', function() {
+                siteMobileNav.classList.remove('open');
+                siteMenuBtn.setAttribute('aria-expanded', 'false');
+                siteMenuBtn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>';
+            });
+        });
+    }
+});
 
 
 // ===== CART PAGE =====
@@ -433,6 +484,12 @@ function renderCart() {
     const cart = getCart();
     const notice = document.querySelector('.notice');
     const ordersHeader = document.querySelector('.orders');
+    const itemCountEl = document.getElementById('cart-item-count');
+    const totalQty = cart.reduce(function(sum, item) { return sum + item.qty; }, 0);
+
+    if (itemCountEl) {
+        itemCountEl.textContent = totalQty === 1 ? '1 item' : totalQty + ' items';
+    }
 
     cartItemsContainer.innerHTML = '';
 
@@ -454,27 +511,21 @@ function renderCart() {
 
         const div = document.createElement('div');
         div.className = 'cart-item';
-        div.style.cssText = `
-            display: grid;
-            grid-template-columns: 70px 1fr 120px 100px 30px;
-            align-items: center;
-            gap: 12px;
-            padding: 14px 0;
-            border-bottom: 0.5px solid #eee;
-        `;
         div.innerHTML = `
-            <img src="${item.img}" alt="${item.name}" style="width:70px;height:70px;object-fit:cover;">
-            <div style="min-width:0;">
-                <p style="font-family:'Lexend',sans-serif;font-size:0.8rem;font-weight:500;color:#3a3a3a;margin:0;">${item.name}</p>
-                <p style="font-family:'Lexend',sans-serif;font-size:0.72rem;color:#888;margin:4px 0 0;">${item.variant}</p>
+            <div class="cart-item-product">
+                <img src="${item.img}" alt="${item.name}" class="cart-item-img">
+                <div class="cart-item-meta">
+                    <p class="cart-item-name">${item.name}</p>
+                    <p class="cart-item-variant">${item.variant}</p>
+                </div>
             </div>
-            <div style="display:flex;align-items:center;gap:8px;">
-                <button onclick="changeCartQty(${item.id}, -1)" style="background:none;border:none;font-size:1.1rem;cursor:pointer;color:#3a3a3a;">−</button>
-                <span style="font-family:'Lexend',sans-serif;font-size:0.85rem;">${item.qty}</span>
-                <button onclick="changeCartQty(${item.id}, 1)" style="background:none;border:none;font-size:1.1rem;cursor:pointer;color:#3a3a3a;">+</button>
+            <div class="cart-qty-control" data-label="Quantity">
+                <button type="button" class="cart-qty-btn" onclick="changeCartQty(${item.id}, -1)" aria-label="Decrease quantity">−</button>
+                <span class="cart-qty-val">${item.qty}</span>
+                <button type="button" class="cart-qty-btn" onclick="changeCartQty(${item.id}, 1)" aria-label="Increase quantity">+</button>
             </div>
-            <p style="font-family:'Lexend',sans-serif;font-size:0.85rem;color:#3a3a3a;margin:0;text-align:right;">PHP ${itemTotal.toFixed(2)}</p>
-            <button onclick="removeFromCart(${item.id})" style="background:none;border:none;cursor:pointer;color:#aaa;font-size:1rem;"><i class="fa-solid fa-trash"></i></button>
+            <p class="cart-item-price" data-label="Price">PHP ${itemTotal.toFixed(2)}</p>
+            <button type="button" class="cart-remove-btn" onclick="removeFromCart(${item.id})" aria-label="Remove item"><i class="fa-solid fa-trash"></i></button>
         `;
         cartItemsContainer.appendChild(div);
     });
@@ -497,21 +548,32 @@ function initProfile() {
     const title = document.getElementById('profile-title');
     if (title) title.innerText = currentUser.fname.toUpperCase() + "'S ACCOUNT";
 
-    const historySection = document.getElementById('order-history-section');
-    const notice = document.querySelector('.notice-1');
+    const emailSub = document.getElementById('profile-email-sub');
+    if (emailSub && currentUser.email) {
+        emailSub.textContent = currentUser.email;
+    }
 
-    if (currentUser.orderHistory && currentUser.orderHistory.length > 0) {
+    const orderRows = document.getElementById('order-rows') || document.getElementById('order-history-section');
+    const countLabel = document.getElementById('order-count-label');
+    const notice = document.querySelector('.notice-1');
+    const orders = currentUser.orderHistory || [];
+
+    if (countLabel) {
+        countLabel.textContent = orders.length === 1 ? '1 order' : orders.length + ' orders';
+    }
+
+    if (orders.length > 0) {
         if (notice) notice.style.display = 'none';
-        currentUser.orderHistory.forEach(function(order) {
+        orders.forEach(function(order) {
             const row = document.createElement('div');
-            row.className = 'order-table-header';
+            row.className = 'order-table-row';
             row.innerHTML = `
-                <span>${order.date}</span>
-                <span>${order.orderNum}</span>
-                <span>PHP ${order.total.toFixed(2)}</span>
-                <span style="color:#d4a373;">${order.status}</span>
+                <span data-label="Date">${order.date}</span>
+                <span class="order-num-cell" data-label="Order #">${order.orderNum}</span>
+                <span data-label="Total">PHP ${order.total.toFixed(2)}</span>
+                <span class="order-status-text" data-label="Status">${order.status}</span>
             `;
-            historySection.appendChild(row);
+            orderRows.appendChild(row);
         });
     }
 }
@@ -525,13 +587,13 @@ function renderCartUserInfo() {
     const currentUser = JSON.parse(localStorage.getItem('pnp-currentUser'));
     if (currentUser) {
         userInfoContainer.innerHTML = `
-            <div style="font-family:'Lexend',sans-serif; margin-bottom:20px; padding:15px; background:#ffffff; border-radius:8px;">
-                <p style="margin:2px 0; font-size:0.9rem;"><strong>Name:</strong> ${currentUser.fname} ${currentUser.lname}</p>
-                <p style="margin:2px 0; font-size:0.9rem;"><strong>Email:</strong> ${currentUser.email}</p>
+            <div class="cart-user-box">
+                <div class="cart-user-row"><span class="cart-user-label">Name:</span> <span>${currentUser.fname} ${currentUser.lname}</span></div>
+                <div class="cart-user-row"><span class="cart-user-label">Email:</span> <span>${currentUser.email}</span></div>
             </div>
         `;
     } else {
-        userInfoContainer.innerHTML = `<p style="font-size:0.8rem;color:#888;padding-left:20px;">Please <a href="login.html">login</a> to see details.</p>`;
+        userInfoContainer.innerHTML = `<div class="cart-user-box cart-user-prompt">Please <a href="login.html">login</a> to see details.</div>`;
     }
 }
 
@@ -604,15 +666,11 @@ const registerBtn = document.querySelector('#login #sign-in');
 if (registerBtn && document.getElementById('input-fname')) {
     const birthdayInput = document.getElementById('input-bday');
     if (birthdayInput) {
-        birthdayInput.addEventListener('input', function() {
-            const digits = this.value.replace(/\D/g, '').slice(0, 8);
-            const parts = [];
-
-            if (digits.length > 0) parts.push(digits.slice(0, 2));
-            if (digits.length > 2) parts.push(digits.slice(2, 4));
-            if (digits.length > 4) parts.push(digits.slice(4, 8));
-
-            this.value = parts.join('-');
+        birthdayInput.max = new Date().toISOString().split('T')[0];
+        birthdayInput.addEventListener('click', function() {
+            if (typeof this.showPicker === 'function') {
+                try { this.showPicker(); } catch (_) {}
+            }
         });
     }
 
@@ -920,3 +978,358 @@ if (forgotBtn && forgotModal) {
     }, 2000);
   });
 }
+
+// ===== HOME CATALOG FILTER, SEARCH, SORT & PRODUCT MODAL WINDOW =====
+document.addEventListener('DOMContentLoaded', function() {
+  const catalogTabs = document.querySelectorAll('.catalog-tab');
+  const catalogSearch = document.getElementById('catalog-search');
+  const catalogSearchClear = document.getElementById('catalog-search-clear');
+  const catalogSort = document.getElementById('catalog-sort');
+  const catalogEmpty = document.getElementById('catalog-empty');
+  const catalogEmptyText = document.getElementById('catalog-empty-text');
+  const catalogResetBtn = document.getElementById('catalog-reset-btn');
+  const pastriesSection = document.getElementById('pastries-section');
+  const flowersSection = document.getElementById('flowers-section');
+  const pastryRow = document.querySelector('#pastries-section .pastry-row');
+  const flowerRow = document.querySelector('#flowers-section .flower-row');
+
+  let activeCat = 'all';
+
+  function sortCards(container, sortMode) {
+    if (!container) return;
+    const cards = Array.from(container.querySelectorAll('a[data-product-id]'));
+    cards.sort(function(a, b) {
+      if (sortMode === 'price-asc') {
+        return Number(a.dataset.minPrice) - Number(b.dataset.minPrice);
+      }
+      if (sortMode === 'price-desc') {
+        return Number(b.dataset.maxPrice) - Number(a.dataset.maxPrice);
+      }
+      return Number(a.dataset.order) - Number(b.dataset.order);
+    });
+    cards.forEach(function(card) {
+      container.appendChild(card);
+    });
+  }
+
+  function applyCatalogFilters() {
+    if (!pastriesSection || !flowersSection) return;
+    const query = (catalogSearch ? catalogSearch.value : '').trim().toLowerCase();
+    const sortMode = catalogSort ? catalogSort.value : 'featured';
+
+    if (catalogSearchClear) {
+      catalogSearchClear.style.display = query ? 'block' : 'none';
+    }
+
+    sortCards(pastryRow, sortMode);
+    sortCards(flowerRow, sortMode);
+
+    let visiblePastries = 0;
+    let visibleFlowers = 0;
+
+    document.querySelectorAll('#menu-products a[data-product-id]').forEach(function(card) {
+      const cat = card.dataset.category || '';
+      const name = (card.dataset.name || '').toLowerCase();
+      const pid = card.dataset.productId || '';
+      const product = productDB[pid];
+      const desc = product ? product.desc.toLowerCase() : '';
+
+      const catOk = activeCat === 'all' || cat === activeCat;
+      const searchOk = !query || name.includes(query) || desc.includes(query) || cat.includes(query);
+      const show = catOk && searchOk;
+
+      card.style.display = show ? '' : 'none';
+      if (show) {
+        if (cat === 'cookies') visiblePastries++;
+        if (cat === 'flowers') visibleFlowers++;
+      }
+    });
+
+    pastriesSection.style.display = visiblePastries > 0 ? '' : 'none';
+    flowersSection.style.display = visibleFlowers > 0 ? '' : 'none';
+
+    if (catalogEmpty) {
+      if (visiblePastries + visibleFlowers === 0) {
+        if (catalogEmptyText) {
+          catalogEmptyText.textContent = query
+            ? 'No treats or blooms matched "' + catalogSearch.value.trim() + '".'
+            : 'No offerings found in this category.';
+        }
+        catalogEmpty.style.display = 'block';
+      } else {
+        catalogEmpty.style.display = 'none';
+      }
+    }
+  }
+
+  catalogTabs.forEach(function(tab) {
+    tab.addEventListener('click', function() {
+      activeCat = tab.dataset.category || 'all';
+      catalogTabs.forEach(function(t) {
+        t.classList.remove('active');
+        t.setAttribute('aria-selected', 'false');
+      });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected', 'true');
+      applyCatalogFilters();
+    });
+  });
+
+  if (catalogSearch) {
+    catalogSearch.addEventListener('input', applyCatalogFilters);
+  }
+  if (catalogSearchClear) {
+    catalogSearchClear.addEventListener('click', function() {
+      catalogSearch.value = '';
+      applyCatalogFilters();
+      catalogSearch.focus();
+    });
+  }
+  if (catalogSort) {
+    catalogSort.addEventListener('change', applyCatalogFilters);
+  }
+  if (catalogResetBtn) {
+    catalogResetBtn.addEventListener('click', function() {
+      activeCat = 'all';
+      if (catalogSearch) catalogSearch.value = '';
+      if (catalogSort) catalogSort.value = 'featured';
+      catalogTabs.forEach(function(t) {
+        const isAll = t.dataset.category === 'all';
+        t.classList.toggle('active', isAll);
+        t.setAttribute('aria-selected', isAll ? 'true' : 'false');
+      });
+      applyCatalogFilters();
+    });
+  }
+
+  // ===== PRODUCT MODAL WINDOW =====
+  const modalOverlay = document.getElementById('product-modal-overlay');
+  if (!modalOverlay) return;
+
+  const pmClose = document.getElementById('pm-close');
+  const pmMainImg = document.getElementById('pm-main-img');
+  const pmThumbs = document.getElementById('pm-thumbs');
+  const pmKicker = document.getElementById('pm-kicker');
+  const pmTitle = document.getElementById('pm-title');
+  const pmPrice = document.getElementById('pm-price');
+  const pmDesc = document.getElementById('pm-desc');
+  const pmNote = document.getElementById('pm-note');
+  const pmVariants = document.getElementById('pm-variants');
+  const pmQtyMinus = document.getElementById('pm-qty-minus');
+  const pmQtyPlus = document.getElementById('pm-qty-plus');
+  const pmQtyNum = document.getElementById('pm-qty-num');
+  const pmAddBtn = document.getElementById('pm-add-btn');
+  const pmFeedback = document.getElementById('pm-feedback');
+  const pmFeedbackText = document.getElementById('pm-feedback-text');
+  const pmAlsoGrid = document.getElementById('pm-also-grid');
+
+  let modalProductId = null;
+  let modalVariantIdx = 0;
+  let modalQty = 1;
+
+  function renderModalPrice() {
+    const product = productDB[modalProductId];
+    if (!product) return;
+    const variant = product.variants[modalVariantIdx] || product.variants[0];
+    const total = (variant.price * modalQty).toFixed(2);
+    if (modalQty > 1) {
+      pmPrice.innerHTML = '₱' + total + '<span class="pm-price-each">(₱' + variant.price.toFixed(2) + ' each)</span>';
+    } else {
+      pmPrice.textContent = '₱' + total;
+    }
+  }
+
+  window.openProductModal = function(pid) {
+    const product = productDB[pid];
+    if (!product) return;
+    modalProductId = pid;
+    modalVariantIdx = 0;
+    modalQty = 1;
+
+    if (pmKicker) pmKicker.textContent = product.kicker || '';
+    pmTitle.textContent = product.name;
+    pmDesc.textContent = product.desc;
+    if (pmNote) {
+      pmNote.innerHTML = '<strong>Atelier Note: </strong>' + (product.tastingNote || '');
+    }
+    pmQtyNum.textContent = '1';
+    if (pmFeedback) pmFeedback.style.display = 'none';
+
+    pmMainImg.src = product.images[0];
+    pmMainImg.alt = product.name;
+
+    pmThumbs.innerHTML = product.images.map(function(src, i) {
+      return '<img src="' + src + '" alt="' + product.name + ' view ' + (i + 1) + '" class="pm-thumb ' + (i === 0 ? 'active' : '') + '" data-img-src="' + src + '">';
+    }).join('');
+
+    pmThumbs.querySelectorAll('.pm-thumb').forEach(function(thumb) {
+      thumb.addEventListener('click', function() {
+        pmThumbs.querySelectorAll('.pm-thumb').forEach(function(t) { t.classList.remove('active'); });
+        thumb.classList.add('active');
+        pmMainImg.src = thumb.dataset.imgSrc;
+      });
+    });
+
+    pmVariants.innerHTML = product.variants.map(function(v, i) {
+      return '<button type="button" class="pm-variant-btn ' + (i === 0 ? 'active' : '') + '" data-v-idx="' + i + '">' +
+        '<div class="pm-variant-label">' + v.label + '</div>' +
+        '<div class="pm-variant-sub">₱' + v.price.toFixed(2) + (v.servingNote ? ' · ' + v.servingNote : '') + '</div>' +
+        '</button>';
+    }).join('');
+
+    pmVariants.querySelectorAll('.pm-variant-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        pmVariants.querySelectorAll('.pm-variant-btn').forEach(function(b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        modalVariantIdx = Number(btn.dataset.vIdx);
+        if (pmFeedback) pmFeedback.style.display = 'none';
+        renderModalPrice();
+      });
+    });
+
+    renderModalPrice();
+
+    if (pmAlsoGrid && product.also) {
+      pmAlsoGrid.innerHTML = product.also.map(function(apid) {
+        const meta = productMeta[apid];
+        const alsoProd = productDB[apid];
+        if (!meta || !alsoProd) return '';
+        return '<button type="button" class="pm-also-item" data-also-id="' + apid + '">' +
+          '<div class="pm-also-img-wrap"><img src="' + meta.img + '" alt="' + meta.label + '"></div>' +
+          '<div class="pm-also-name">' + (alsoProd.shortName || meta.label) + '</div>' +
+          '<div class="pm-also-price">From ₱' + alsoProd.variants[0].price.toFixed(2) + '</div>' +
+          '</button>';
+      }).join('');
+
+      pmAlsoGrid.querySelectorAll('.pm-also-item').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          window.openProductModal(btn.dataset.alsoId);
+        });
+      });
+    }
+
+    modalOverlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  };
+
+  function closeProductModal() {
+    modalOverlay.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  pmClose.addEventListener('click', closeProductModal);
+  modalOverlay.addEventListener('click', function(e) {
+    if (e.target === modalOverlay) closeProductModal();
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && modalOverlay.classList.contains('open')) {
+      closeProductModal();
+    }
+  });
+
+  pmQtyMinus.addEventListener('click', function() {
+    modalQty = Math.max(1, modalQty - 1);
+    pmQtyNum.textContent = String(modalQty);
+    if (pmFeedback) pmFeedback.style.display = 'none';
+    renderModalPrice();
+  });
+
+  pmQtyPlus.addEventListener('click', function() {
+    modalQty += 1;
+    pmQtyNum.textContent = String(modalQty);
+    if (pmFeedback) pmFeedback.style.display = 'none';
+    renderModalPrice();
+  });
+
+  pmAddBtn.addEventListener('click', function() {
+    const product = productDB[modalProductId];
+    if (!product) return;
+    const variant = product.variants[modalVariantIdx] || product.variants[0];
+    const cart = getCart();
+    const existing = cart.find(function(item) {
+      return item.name === product.name && item.variant === variant.label;
+    });
+    if (existing) {
+      existing.qty += modalQty;
+      existing.img = product.images[0];
+    } else {
+      cart.push({
+        id: Date.now(),
+        name: product.name,
+        variant: variant.label,
+        price: variant.price,
+        qty: modalQty,
+        img: product.images[0]
+      });
+    }
+    saveCart(cart);
+    updateCartCount();
+    if (pmFeedbackText) {
+      pmFeedbackText.textContent = 'Added ' + modalQty + ' × ' + variant.label;
+    }
+    if (pmFeedback) pmFeedback.style.display = 'flex';
+  });
+
+  // Quick Add directly from catalog card footer without opening modal
+  document.querySelectorAll('.catalog-quick-add').forEach(function(btn) {
+    const originalText = btn.textContent;
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      const pid = btn.dataset.quickAdd;
+      const product = productDB[pid];
+      if (!product) return;
+      const variant = product.variants[0];
+      const cart = getCart();
+      const existing = cart.find(function(item) {
+        return item.name === product.name && item.variant === variant.label;
+      });
+      if (existing) {
+        existing.qty += 1;
+        existing.img = product.images[0];
+      } else {
+        cart.push({
+          id: Date.now(),
+          name: product.name,
+          variant: variant.label,
+          price: variant.price,
+          qty: 1,
+          img: product.images[0]
+        });
+      }
+      saveCart(cart);
+      updateCartCount();
+      btn.textContent = '✓ Added';
+      btn.classList.add('added');
+      window.setTimeout(function() {
+        btn.textContent = originalText;
+        btn.classList.remove('added');
+      }, 1200);
+    });
+  });
+
+  // Intercept product card & hero CTA clicks to open modal instead of switching page
+  document.querySelectorAll('#menu-products a[data-product-id], #hero a[data-product-id]').forEach(function(link) {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      window.openProductModal(link.dataset.productId);
+    });
+  });
+
+  // Also intercept navbar search result clicks on the home page to open modal
+  document.addEventListener('click', function(e) {
+    const resultLink = e.target.closest('a.search-result-item');
+    if (!resultLink) return;
+    const href = resultLink.getAttribute('href') || '';
+    const match = href.match(/id=([a-z0-9]+)/i);
+    if (match && productDB[match[1]]) {
+      e.preventDefault();
+      const desktopResults = document.getElementById('search-results');
+      const mobileResults = document.getElementById('mobile-search-results');
+      if (desktopResults) desktopResults.classList.remove('open');
+      if (mobileResults) mobileResults.classList.remove('open');
+      window.openProductModal(match[1]);
+    }
+  });
+});
+

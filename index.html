@@ -14,75 +14,39 @@
 </head>
 <body>
 
-<nav id="navbar">
+<header id="site-header">
+  <div class="site-header-inner">
+    <a href="#home" class="site-brand"><img src="images/PETALS N PATRY LOGO.png" alt="Petals n Pastry Logo" class="site-brand-logo"></a>
 
-  <!-- MOBILE NAVBAR -->
-  <div id="mobile-navbar">
-    <button id="hamburger-btn" aria-label="Open menu">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-    <a href="index.html#home" id="mobile-logo-link" aria-label="Go to homepage">
-      <img src="pastel logo.png" alt="Petals n Pastry" id="mobile-logo-img">
-    </a>
-    <div id="mobile-icons">
-      <a href="#" id="mobile-search-btn"><i class="fa-solid fa-magnifying-glass"></i></a>
-      <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
-      <a href="profile.html"><i class="fa-solid fa-user"></i></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#pastries-section">Pastries</a>
+      <a href="#flowers-section">Flowers</a>
+      <a href="profile.html">Orders</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="site-header-actions">
+      <a href="login.html" id="nav-account-btn" aria-label="Account" title="Account">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </a>
+      <a href="cart.html" id="nav-bag-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span>Bag</span>
+        <span id="nav-bag-count-wrap">(<span id="nav-bag-count">0</span>)</span>
+      </a>
+      <button type="button" id="site-menu-btn" aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
     </div>
   </div>
 
-  <!-- DESKTOP NAVBAR -->
-<div id="nav-logo">
-  <a href="index.html">
-    <img src="images/PETALS N PATRY LOGO.png" alt="Petals n Pastry Logo">
-  </a>
-</div>
-
-  <ul id="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="#menu-products">Menu</a></li>
-    <li><a href="#about-us">About Us</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-
-  <div id="nav-icons">
-    <div id="search-inline">
-      <i class="fa-solid fa-magnifying-glass"></i>
-      <input type="text" placeholder="SEARCH..." id="search-input" autocomplete="off">
-      <button id="close-search">✕</button>
-    </div>
-    <a href="#" id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></a>
-    <a href="profile.html"><i class="fa-solid fa-user"></i></a>
-    <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
-    <div id="search-results"></div>
-  </div>
-</nav>
-
-<!--mobile search feature-->
-<div id="mobile-search-bar">
-  <input type="text" id="mobile-search-input" placeholder="SEARCH..." autocomplete="off">
-  <button id="mobile-search-close">✕</button>
-</div>
-<div id="mobile-search-results"></div>
-
-<!-- DRAWER — outside nav -->
-<div id="mobile-drawer-overlay"></div>
-<div id="mobile-drawer">
-  <button id="drawer-close-btn" aria-label="Close menu">✕</button>
-  <ul id="drawer-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="#menu-products">Menu</a></li>
-    <li><a href="#about-us">About Us</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <div id="mobile-social-icons" aria-label="Social media links">
-    <a href="javascript:void(0)" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
-    <a href="https://www.instagram.com/petalsnpastry_ceb" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
-    <a href="javascript:void(0)" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-tiktok"></i></a>
-  </div>
-</div>
+  <nav id="site-mobile-nav" aria-label="Mobile Navigation">
+    <a href="#pastries-section">Pastries</a>
+    <a href="#flowers-section">Flowers</a>
+    <a href="profile.html">Orders</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
     <!--HOME PAGE-->
     <span id="home"></span>
@@ -92,125 +56,196 @@
             <div id="deco-card">
                 <h3>Cookie Overload Chocolate</h3>
                 <p>Our Cookie Overload Chocolate is officially here—velvety smooth chocolate packed to the brim with buttery, crunchy cookie chunks.</p>
-                <a href="selection.html?id=chips"><button>Order Here</button></a>
+                <a href="selection.html?id=chips" data-product-id="chips"><button type="button">Order Here</button></a>
             </div>
         </div>
     </div>
 
     <!--MENU OF PRODUCTS-->
     <div id="menu-products">
-        <h2 class="lexend-font">Our Pastries</h2>
-        <div class="pastry-row">
-            <a href="selection.html?id=biscoff">
-                <div class="pastry-card">
-                    <div class="biscoff-img"><img src="images/biscoff.png" alt="Crunchy Biscoff Cookie"></div>
-                    <div class="product-info">
-                        <div class="product-price">₱160.00</div>
-                        <div class="product-name">Crunchy Biscoff Cookie</div>
-                    </div>
+        <!-- Category Tabs, Search Bar & Sorting Option -->
+        <div class="catalog-toolbar">
+            <div class="catalog-tabs" role="tablist" aria-label="Filter menu by category">
+                <button type="button" class="catalog-tab active" data-category="all" aria-selected="true">All Offerings</button>
+                <button type="button" class="catalog-tab" data-category="cookies" aria-selected="false">Artisan Cookies</button>
+                <button type="button" class="catalog-tab" data-category="flowers" aria-selected="false">Fresh Florals</button>
+            </div>
+            <div class="catalog-controls">
+                <div class="catalog-search-wrap">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <input type="search" id="catalog-search" placeholder="Search cookies or blooms..." aria-label="Search cookies or blooms">
+                    <button type="button" id="catalog-search-clear" aria-label="Clear search" style="display:none;">✕</button>
                 </div>
-            </a>
-            <a href="selection.html?id=matcha">
-                <div class="pastry-card">
-                    <div class="matcha-img"><img src="images/matcha.png" alt="Matcha Cookie with White Chocolate"></div>
-                    <div class="product-info">
-                        <div class="product-price">₱160.00</div>
-                        <div class="product-name">Matcha Cookie with White Chocolate</div>
-                    </div>
-                </div>
-            </a>
-            <a href="selection.html?id=chips">
-                <div class="pastry-card">
-                    <div class="chips-img"><img src="images/chips.png" alt="Chocolate Chip Cookie"></div>
-                    <div class="product-info">
-                        <div class="product-price">₱160.00</div>
-                        <div class="product-name">Chocolate Chip Cookie</div>
-                    </div>
-                </div>
-            </a>
-            <a href="selection.html?id=smores">
-                <div class="pastry-card">
-                    <div class="Smores-img"><img src="images/smores.png" alt="S'mores Cookie"></div>
-                    <div class="product-info">
-                        <div class="product-price">₱160.00</div>
-                        <div class="product-name">S'mores Cookie</div>
-                    </div>
-                </div>
-            </a>
-            <a href="selection.html?id=chips">
-                <div class="pastry-card">
-                    <div class="chips-img"><img src="images/chips.png" alt="Chocolate Chip Cookie"></div>
-                    <div class="product-info">
-                        <div class="product-price">₱160.00</div>
-                        <div class="product-name">Chocolate Chip Cookie</div>
-                    </div>
-                </div>
-            </a>
-            <a href="selection.html?id=smores">
-                <div class="pastry-card">
-                    <div class="Smores-img"><img src="images/smores.png" alt="S'mores Cookie"></div>
-                    <div class="product-info">
-                        <div class="product-price">₱160.00</div>
-                        <div class="product-name">S'mores Cookie</div>
-                    </div>
-                </div>
-            </a>
-            <a href="selection.html?id=redvelvet">
-                <div class="pastry-card">
-                    <div class="RedVelvet-img"><img src="images/RedVelvet.png" alt="Red Velvet Cookie"></div>
-                    <div class="product-info">
-                        <div class="product-price">₱160.00</div>
-                        <div class="product-name">Red Velvet Cookie</div>
-                    </div>
-                </div>
-            </a>
-            <a href="selection.html?id=matcha">
-                <div class="pastry-card">
-                    <div class="matcha-img"><img src="images/matcha.png" alt="Matcha Cookie with White Chocolate"></div>
-                    <div class="product-info">
-                        <div class="product-price">₱160.00</div>
-                        <div class="product-name">Matcha Cookie with White Chocolate</div>
-                    </div>
-                </div>
-            </a>
+                <select id="catalog-sort" aria-label="Sort offerings">
+                    <option value="featured">Sort: Curated Order</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                </select>
+            </div>
         </div>
 
-        <h2 class="lexend-font">Our Flowers</h2>
-        <div class="flower-list">
-            <div class="flower-row">
-                <a href="selection.html?id=roses">
-                    <div class="flower-card">
-                        <div class="Roses-img"><img src="images/roses.png" alt="Roses"></div>
-                        <div class="product-info">
-                            <div class="product-price">₱50.00</div>
-                            <div class="product-name">Roses</div>
+        <div id="catalog-empty" class="catalog-empty" style="display:none;">
+            <p id="catalog-empty-text">No treats or blooms matched your search.</p>
+            <button type="button" id="catalog-reset-btn">Reset Filters</button>
+        </div>
+
+        <div id="pastries-section">
+            <div class="catalog-section-head">
+                <div>
+                    <h2 class="alice-font">Our Pastries</h2>
+                    <p class="catalog-section-sub">Thick, crisp-edged cookies available individually or in ribboned boxes of six.</p>
+                </div>
+                <span class="catalog-section-count">5 varieties</span>
+            </div>
+            <div class="pastry-row catalog-grid">
+                <a href="selection.html?id=biscoff" class="catalog-card" data-product-id="biscoff" data-category="cookies" data-name="Crunchy Biscoff Cookie" data-min-price="30" data-max-price="160" data-order="0">
+                    <div class="catalog-card-media"><img src="images/biscoff.png" alt="Crunchy Biscoff Cookie"></div>
+                    <div class="catalog-card-body">
+                        <div>
+                            <div class="catalog-card-meta">
+                                <span>Artisan Cookie · Solo &amp; Box of 6</span>
+                                <span class="catalog-card-tag">Best Seller</span>
+                            </div>
+                            <h3 class="catalog-card-title">Crunchy Biscoff Cookie</h3>
+                        </div>
+                        <div class="catalog-card-footer">
+                            <div class="catalog-card-price">₱30.00 <span class="price-max">– ₱160.00</span></div>
+                            <button type="button" class="catalog-quick-add" data-quick-add="biscoff">+ Add Solo</button>
                         </div>
                     </div>
                 </a>
-                <a href="selection.html?id=sunflowers">
-                    <div class="flower-card">
-                        <div class="Sunflowers-img"><img src="images/sunflowers.png" alt="Sunflowers"></div>
-                        <div class="product-info">
-                            <div class="product-price">₱100.00</div>
-                            <div class="product-name">Sunflowers</div>
+                <a href="selection.html?id=matcha" class="catalog-card" data-product-id="matcha" data-category="cookies" data-name="Matcha Cookie with White Chocolate" data-min-price="30" data-max-price="160" data-order="1">
+                    <div class="catalog-card-media"><img src="images/matcha.png" alt="Matcha Cookie with White Chocolate"></div>
+                    <div class="catalog-card-body">
+                        <div>
+                            <div class="catalog-card-meta">
+                                <span>Artisan Cookie · Solo &amp; Box of 6</span>
+                            </div>
+                            <h3 class="catalog-card-title">Matcha Cookie with White Chocolate</h3>
+                        </div>
+                        <div class="catalog-card-footer">
+                            <div class="catalog-card-price">₱30.00 <span class="price-max">– ₱160.00</span></div>
+                            <button type="button" class="catalog-quick-add" data-quick-add="matcha">+ Add Solo</button>
                         </div>
                     </div>
                 </a>
-                <a href="selection.html?id=tulips">
-                    <div class="flower-card">
-                        <div class="Tulips-img"><img src="images/tulips.png" alt="Tulips"></div>
-                        <div class="product-info">
-                            <div class="product-price">₱70.00</div>
-                            <div class="product-name">Tulips</div>
+                <a href="selection.html?id=chips" class="catalog-card" data-product-id="chips" data-category="cookies" data-name="Chocolate Chip Cookie" data-min-price="30" data-max-price="160" data-order="2">
+                    <div class="catalog-card-media"><img src="images/chips.png" alt="Chocolate Chip Cookie"></div>
+                    <div class="catalog-card-body">
+                        <div>
+                            <div class="catalog-card-meta">
+                                <span>Artisan Cookie · Solo &amp; Box of 6</span>
+                                <span class="catalog-card-tag">House Favorite</span>
+                            </div>
+                            <h3 class="catalog-card-title">Chocolate Chip Cookie</h3>
+                        </div>
+                        <div class="catalog-card-footer">
+                            <div class="catalog-card-price">₱30.00 <span class="price-max">– ₱160.00</span></div>
+                            <button type="button" class="catalog-quick-add" data-quick-add="chips">+ Add Solo</button>
                         </div>
                     </div>
                 </a>
-                <a href="selection.html?id=orchids">
-                    <div class="flower-card">
-                        <div class="Orchids-img"><img src="images/orchids.png" alt="Orchids"></div>
-                        <div class="product-info">
-                            <div class="product-price">₱180.00</div>
-                            <div class="product-name">Orchids</div>
+                <a href="selection.html?id=smores" class="catalog-card" data-product-id="smores" data-category="cookies" data-name="S'mores Cookie" data-min-price="30" data-max-price="160" data-order="3">
+                    <div class="catalog-card-media"><img src="images/smores.png" alt="S'mores Cookie"></div>
+                    <div class="catalog-card-body">
+                        <div>
+                            <div class="catalog-card-meta">
+                                <span>Artisan Cookie · Solo &amp; Box of 6</span>
+                            </div>
+                            <h3 class="catalog-card-title">S'mores Cookie</h3>
+                        </div>
+                        <div class="catalog-card-footer">
+                            <div class="catalog-card-price">₱30.00 <span class="price-max">– ₱160.00</span></div>
+                            <button type="button" class="catalog-quick-add" data-quick-add="smores">+ Add Solo</button>
+                        </div>
+                    </div>
+                </a>
+                <a href="selection.html?id=redvelvet" class="catalog-card" data-product-id="redvelvet" data-category="cookies" data-name="Red Velvet Cookie" data-min-price="30" data-max-price="160" data-order="4">
+                    <div class="catalog-card-media"><img src="images/RedVelvet.png" alt="Red Velvet Cookie"></div>
+                    <div class="catalog-card-body">
+                        <div>
+                            <div class="catalog-card-meta">
+                                <span>Artisan Cookie · Solo &amp; Box of 6</span>
+                            </div>
+                            <h3 class="catalog-card-title">Red Velvet Cookie</h3>
+                        </div>
+                        <div class="catalog-card-footer">
+                            <div class="catalog-card-price">₱30.00 <span class="price-max">– ₱160.00</span></div>
+                            <button type="button" class="catalog-quick-add" data-quick-add="redvelvet">+ Add Solo</button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div id="flowers-section">
+            <div class="catalog-section-head">
+                <div>
+                    <h2 class="alice-font">Our Flowers</h2>
+                    <p class="catalog-section-sub">Single kraft-wrapped stems or full hand-tied bouquets curated to pair with pastries.</p>
+                </div>
+                <span class="catalog-section-count">4 botanical selections</span>
+            </div>
+            <div class="flower-row catalog-grid">
+                <a href="selection.html?id=roses" class="catalog-card" data-product-id="roses" data-category="flowers" data-name="Roses" data-min-price="50" data-max-price="500" data-order="0">
+                    <div class="catalog-card-media"><img src="images/roses.png" alt="Roses"></div>
+                    <div class="catalog-card-body">
+                        <div>
+                            <div class="catalog-card-meta">
+                                <span>Fresh Florals · Stem &amp; Bouquet</span>
+                                <span class="catalog-card-tag">Signature Bloom</span>
+                            </div>
+                            <h3 class="catalog-card-title">Roses</h3>
+                        </div>
+                        <div class="catalog-card-footer">
+                            <div class="catalog-card-price">₱50.00 <span class="price-max">– ₱500.00</span></div>
+                            <button type="button" class="catalog-quick-add" data-quick-add="roses">+ Add Single</button>
+                        </div>
+                    </div>
+                </a>
+                <a href="selection.html?id=sunflowers" class="catalog-card" data-product-id="sunflowers" data-category="flowers" data-name="Sunflowers" data-min-price="100" data-max-price="550" data-order="1">
+                    <div class="catalog-card-media"><img src="images/sunflowers.png" alt="Sunflowers"></div>
+                    <div class="catalog-card-body">
+                        <div>
+                            <div class="catalog-card-meta">
+                                <span>Fresh Florals · Stem &amp; Bouquet</span>
+                            </div>
+                            <h3 class="catalog-card-title">Sunflowers</h3>
+                        </div>
+                        <div class="catalog-card-footer">
+                            <div class="catalog-card-price">₱100.00 <span class="price-max">– ₱550.00</span></div>
+                            <button type="button" class="catalog-quick-add" data-quick-add="sunflowers">+ Add Single</button>
+                        </div>
+                    </div>
+                </a>
+                <a href="selection.html?id=tulips" class="catalog-card" data-product-id="tulips" data-category="flowers" data-name="Tulips" data-min-price="70" data-max-price="600" data-order="2">
+                    <div class="catalog-card-media"><img src="images/tulips.png" alt="Tulips"></div>
+                    <div class="catalog-card-body">
+                        <div>
+                            <div class="catalog-card-meta">
+                                <span>Fresh Florals · Stem &amp; Bouquet</span>
+                            </div>
+                            <h3 class="catalog-card-title">Tulips</h3>
+                        </div>
+                        <div class="catalog-card-footer">
+                            <div class="catalog-card-price">₱70.00 <span class="price-max">– ₱600.00</span></div>
+                            <button type="button" class="catalog-quick-add" data-quick-add="tulips">+ Add Single</button>
+                        </div>
+                    </div>
+                </a>
+                <a href="selection.html?id=orchids" class="catalog-card" data-product-id="orchids" data-category="flowers" data-name="Orchids" data-min-price="180" data-max-price="800" data-order="3">
+                    <div class="catalog-card-media"><img src="images/orchids.png" alt="Orchids"></div>
+                    <div class="catalog-card-body">
+                        <div>
+                            <div class="catalog-card-meta">
+                                <span>Fresh Florals · Stem &amp; Bouquet</span>
+                                <span class="catalog-card-tag">Atelier Selection</span>
+                            </div>
+                            <h3 class="catalog-card-title">Orchids</h3>
+                        </div>
+                        <div class="catalog-card-footer">
+                            <div class="catalog-card-price">₱180.00 <span class="price-max">– ₱800.00</span></div>
+                            <button type="button" class="catalog-quick-add" data-quick-add="orchids">+ Add Single</button>
                         </div>
                     </div>
                 </a>
@@ -218,62 +253,114 @@
         </div>
     </div>
 
-    <!--ABOUT US-->
-    <div id="about-us-section">
-        <div id="about-us">
-            <h3>founder of Petals n Pastry</h3>
-            <h5>Hi I'm Davina, Welcome</h5>
-            <p>"Petals and Pastry is a pastry e-commerce website that showcase and sells delicious pastries. With this platform, we aim to bring joy and sweetness to our customers through our carefully crafted treats."</p>
-            <div id="social-icons">
-                <a href="javascript:void(0)" target="_blank"><i class="fa-brands fa-facebook"></i></a>
-                <a href="https://www.instagram.com/petalsnpastry_ceb" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-                <a href="javascript:void(0)" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+    <!--PRODUCT DETAIL MODAL WINDOW-->
+    <div id="product-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+        <div id="product-modal-box">
+            <button type="button" id="pm-close" aria-label="Close product window">✕</button>
+            <div id="pm-grid">
+                <div id="pm-gallery">
+                    <div id="pm-main-img-wrap">
+                        <img id="pm-main-img" src="" alt="">
+                    </div>
+                    <div id="pm-thumbs"></div>
+                </div>
+                <div id="pm-details">
+                    <div class="pm-details-top">
+                        <p id="pm-kicker"></p>
+                        <h2 id="pm-title"></h2>
+                        <p id="pm-price"></p>
+                        <p id="pm-desc"></p>
+                        <p id="pm-note" class="pm-note"></p>
+                        <div class="pm-label">Select Format</div>
+                        <div id="pm-variants"></div>
+                        <div id="pm-actions">
+                            <div id="pm-qty">
+                                <button type="button" id="pm-qty-minus" aria-label="Decrease quantity">−</button>
+                                <span id="pm-qty-num">1</span>
+                                <button type="button" id="pm-qty-plus" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button type="button" id="pm-add-btn">Add to Bag</button>
+                        </div>
+                        <div id="pm-feedback" style="display:none;">
+                            <span id="pm-feedback-text">Added to Bag</span>
+                            <a href="cart.html">Open Bag &amp; Checkout</a>
+                        </div>
+                    </div>
+                    <div id="pm-also">
+                        <div class="pm-label">You may also like</div>
+                        <div id="pm-also-grid"></div>
+                    </div>
+                </div>
             </div>
         </div>
-        <div id="about-us-right">
-            <img src="images/aboutmeSelfie.jpg" alt="Petals n Pastry selfie">
-        </div>
     </div>
 
-    <!--Forms/Footer Portion-->
-    <div id="sub-footer">
-        <div id="categories">
-            <h2 class="lexend-font">Categories</h2>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#menu">Menu</a></li>
-                <li><a href="#about-us">About Us</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-        <span id="contact"></span>
-        <div id="contact-info">
-            <ul>
-                <h2 class="lexend-font">Contact</h2>
-                <li>Address: Cebu City, Philippines</li>
-                <li>Telephone: +63 111 143 6767</li>
-                <li>Email: petalsnpastries@cit.edu</li>
-            </ul>
-        </div>
-        <div id="contact-form">
-            <h2 class="lexend-font">Contact Form</h2>
-            <form class="contact-form">
-                <input type="text" placeholder="Name" required>
-                <input type="tel" placeholder="Phone no." required>
-                <div class="textarea-container">
-                    <textarea placeholder="Message" rows="5"></textarea>
+    <!--Footer Portion-->
+    <footer id="contact" class="site-footer">
+        <div class="site-footer-inner">
+            <div class="site-footer-grid">
+                <div class="site-footer-col-brand">
+                    <p class="site-footer-brand">Petals &amp; Pastry</p>
+                    <p class="site-footer-tagline">
+                        Hand-baked cookies and bespoke floral arrangements crafted daily in Cebu City.
+                    </p>
+                    <ul class="site-footer-contact-list">
+                        <li>
+                            <svg class="site-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Cebu City, Philippines</span>
+                        </li>
+                        <li>
+                            <svg class="site-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <a href="tel:+631111436767" class="site-footer-phone">+63 111 143 6767</a>
+                        </li>
+                        <li>
+                            <svg class="site-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <a href="mailto:petalsnpastries@cit.edu">petalsnpastries@cit.edu</a>
+                        </li>
+                        <li>
+                            <svg class="site-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                            <a href="https://www.instagram.com/petalsnpastry_ceb" target="_blank" rel="noopener noreferrer">@petalsnpastry_ceb</a>
+                        </li>
+                    </ul>
                 </div>
-                <button type="submit">Submit</button>
-            </form>
-            <p id="contact-success" style="display:none; color: #ffffff; font-family: 'Lexend', sans-serif; font-size: 0.85rem; margin-top: 8px;">Message sent successfully!</p>
-        </div>
-    </div>
 
-    <!--footer-->
-    <div id="footer">
-        <footer>
-            <h6>© 2026 Petals & Pastry. All rights reserved.</h6>
-        </footer>
+                <div class="site-footer-col-links">
+                    <h3 class="site-footer-heading">Categories</h3>
+                    <ul class="site-footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#pastries-section">Our Pastries</a></li>
+                        <li><a href="#flowers-section">Our Flowers</a></li>
+                        <li><a href="profile.html#orders">My Orders</a></li>
+                    </ul>
+                </div>
+
+                <div class="site-footer-col-form">
+                    <h3 class="site-footer-heading">Contact Form</h3>
+                    <form class="site-footer-form contact-form">
+                        <div class="site-footer-input-row">
+                            <input type="text" placeholder="Name" aria-label="Name" required>
+                            <input type="tel" placeholder="Phone no." aria-label="Phone number" required>
+                        </div>
+                        <textarea rows="3" placeholder="Message" aria-label="Message"></textarea>
+                        <div class="site-footer-form-row">
+                            <span id="contact-success" class="site-footer-success" style="display:none;">Message sent successfully!</span>
+                            <button type="submit" class="site-footer-submit">Submit</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="site-footer-bottom">
+                <p>© 2026 Petals &amp; Pastry. All rights reserved.</p>
+                <p>Cebu City, Philippines · Cash on Delivery &amp; GCash</p>
+            </div>
+        </div>
+    </footer>
+
+    <div style="position:fixed; right:16px; bottom:16px; z-index:999; display:flex; align-items:center; gap:8px; background:#22191C; color:#FAF8F5; padding:8px 12px; border-radius:8px; box-shadow:0 8px 24px rgba(0,0,0,0.22); font-family:'Lexend',sans-serif; font-size:12px;">
+        <span style="opacity:0.8;">Current Site</span>
+        <a href="/improved" style="background:#8F3D50; color:#FAF8F5; text-decoration:none; padding:5px 10px; border-radius:5px; font-weight:500;">Improved UI</a>
+        <a href="/improved" target="_blank" rel="noopener noreferrer" style="color:#FAF8F5; text-decoration:underline; padding:4px 4px; font-weight:500;">New Tab ↗</a>
     </div>
 
 </body>

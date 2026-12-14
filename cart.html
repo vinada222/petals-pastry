@@ -19,182 +19,163 @@
 </head>
 <body>
 
-<nav id="navbar">
+<header id="site-header">
+  <div class="site-header-inner">
+    <a href="index.html" class="site-brand"><img src="images/PETALS N PATRY LOGO.png" alt="Petals n Pastry Logo" class="site-brand-logo"></a>
 
-  <!-- MOBILE NAVBAR -->
-  <div id="mobile-navbar">
-    <button id="hamburger-btn" aria-label="Open menu">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-    <a href="index.html#home" id="mobile-logo-link" aria-label="Go to homepage">
-  <img src="pastel logo.png" alt="Petals n Pastry" id="mobile-logo-img">
-</a>
-    <div id="mobile-icons">
-      <a href="#" id="mobile-search-btn"><i class="fa-solid fa-magnifying-glass"></i></a>
-      <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
-      <a href="profile.html"><i class="fa-solid fa-user"></i></a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html#pastries-section">Pastries</a>
+      <a href="index.html#flowers-section">Flowers</a>
+      <a href="profile.html">Orders</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <div class="site-header-actions">
+      <a href="login.html" id="nav-account-btn" aria-label="Account" title="Account">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </a>
+      <a href="cart.html" id="nav-bag-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span>Bag</span>
+        <span id="nav-bag-count-wrap">(<span id="nav-bag-count">0</span>)</span>
+      </a>
+      <button type="button" id="site-menu-btn" aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
     </div>
   </div>
 
-   <!-- DESKTOP NAVBAR -->
-<div id="nav-logo">
-  <a href="index.html">
-    <img src="images/PETALS N PATRY LOGO.png" alt="Petals n Pastry Logo">
-  </a>
-</div>
-
-  <ul id="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="index.html#menu-products">Menu</a></li>
-    <li><a href="index.html#about-us">About Us</a></li>
-    <li><a href="index.html#contact">Contact</a></li>
-  </ul>
-
-  <div id="nav-icons">
-    <div id="search-inline">
-      <i class="fa-solid fa-magnifying-glass"></i>
-      <input type="text" placeholder="SEARCH..." id="search-input" autocomplete="off">
-      <button id="close-search">✕</button>
-    </div>
-    <a href="#" id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></a>
-    <a href="profile.html"><i class="fa-solid fa-user"></i></a>
-    <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
-    <div id="search-results"></div>
-  </div>
-</nav>
-
-<!--mobile search feature-->
-<div id="mobile-search-bar">
-  <input type="text" id="mobile-search-input" placeholder="SEARCH..." autocomplete="off">
-  <button id="mobile-search-close">✕</button>
-</div>
-<div id="mobile-search-results"></div>
-
-<!-- DRAWER — outside nav -->
-<div id="mobile-drawer-overlay"></div>
-<div id="mobile-drawer">
-  <button id="drawer-close-btn" aria-label="Close menu">✕</button>
-  <ul id="drawer-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="index.html#menu-products">Menu</a></li>
-    <li><a href="index.html#about-us">About Us</a></li>
-    <li><a href="index.html#contact">Contact</a></li>
-  </ul>
-</div>
-    <!--Cart Info-->
-    <span id="cart"></span>
+  <nav id="site-mobile-nav" aria-label="Mobile Navigation">
+    <a href="index.html#pastries-section">Pastries</a>
+    <a href="index.html#flowers-section">Flowers</a>
+    <a href="profile.html">Orders</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+<!--Cart Info-->
+<span id="cart"></span>
 <div id="cart-info">
     <div id="hero">
         <img src="images/floral bg.png" alt="cart">
     </div>
     <div id="cart-card">
-        <h3>Shopping Cart</h3>
-
-<!--        <div class="cart-row">
-    <div>
-        <p>Delivery Address & Customer Details</p>
-    <p2>Davina Ligan
-    </p2>
-</div>
-
-    <div id="user-address">95 Don Bosco Rd, Labangon<br>Cebu City 6000</div>
-    <a href="#">CHANGE</a>
-</div>-->
-<div id="cart-user-details"></div>
-        
-        <div class="orders">
-    <p>Item</p> 
-    <p></p> <p>Quantity</p> 
-    <p>Price</p>
-    <p></p> </div>
-         <div class="end-row"></div>
-
-         <div id="cart-items-container"></div>
-
-         <div class="notice">
-            <p>Your cart is still empty</p>
-         </div>
-
-         <div class="s-row">
-            <p>Payment Method</p> <p>Cash On Delivery</p>
-            <a href="#">CHANGE</a>
-         </div>
-         <div class="e-row"></div>
-
-    <div id="add-details">
-    <span class="add-details-placeholder">Additional Order Details:</span>
-    <div id="input" contenteditable="true"></div>
-</div>
-
-<div id="shipping-details">
-    <div class="shipping-row"><span>Order Total:</span><span>PHP 0.00</span></div>
-
-    <div class="shipping-row"><span>Shipping Subtotal:</span><span>FREE</span></div>
-
-    <div class="shipping-row"><span>Total Payment:</span><span>PHP 0.00</span></div>
-    </div>
-    
-    <div id="check-outbtn" style="position: relative;">
-    <button onclick="processCheckout()">CHECKOUT</button>
-
-    <div id="checkout-message" style="
-        font-family: 'Lexend', sans-serif; 
-        font-size: 0.85rem; 
-        font-weight: 500; 
-        position: absolute; 
-        top: 100%; 
-        right: 5; 
-        margin-top: 0.5rem; 
-
-        width: max-content;">
-    </div>
-</div>
-       </div>
-   </div>  
-</div>
-
-    <!--Forms/Footer Portion-->
-    <div id="sub-footer">
-    <div id="categories">
-        <h2 class="lexend-font">Categories</h2>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="main_page.html#menu">Menu</a></li>
-            <li><a href="#about-us">About Us</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </div>
-
-    <span id="contact"></span>
-    <div id="contact-info">
-        <ul>
-        <h2 class="lexend-font">Contact</h2>
-        <li>Address: Cebu City, Philippines</li>
-        <li>Telephone: +63 111 143 6767</li>
-        <li>Email: petalsnpastries@cit.edu</li>
-        </ul>
-    </div>
-
-    <div id="contact-form">
-        <h2 class="lexend-font">Contact Form</h2>
-        <form class="contact-form">
-            <input type="text" placeholder="Name" required>
-            <input type="tel" placeholder="Phone no." required>
-            <div class="textarea-container">
-                <textarea placeholder="Message" rows="5"></textarea>
+        <div class="cart-header-bar">
+            <div class="cart-title-group">
+                <h3 id="cart-title">Shopping Cart</h3>
+                <span id="cart-item-count" class="cart-count-label">0 items</span>
             </div>
-            <button type="submit">Submit</button>
-        </form>
+            <a href="index.html#pastries-section" class="cart-continue-link">CONTINUE SHOPPING</a>
+        </div>
+
+        <div id="cart-user-details"></div>
+
+        <div class="cart-table-wrap">
+            <div class="orders">
+                <span class="orders-col-item">Item</span>
+                <span class="orders-col-qty">Quantity</span>
+                <span class="orders-col-price">Price</span>
+                <span class="orders-col-action" aria-hidden="true"></span>
+            </div>
+
+            <div id="cart-items-container"></div>
+
+            <div class="notice">
+                <p>Your cart is still empty</p>
+                <a href="index.html#pastries-section" class="notice-shop-btn">Browse Pastries &amp; Flowers</a>
+            </div>
+        </div>
+
+        <div class="s-row">
+            <span class="s-row-label">Payment Method</span>
+            <div class="s-row-right">
+                <span class="s-row-value">Cash On Delivery</span>
+                <a href="#">CHANGE</a>
+            </div>
+        </div>
+
+        <div class="cart-summary-grid">
+            <div id="add-details">
+                <span class="add-details-placeholder">Additional Order Details:</span>
+                <div id="input" contenteditable="true"></div>
+            </div>
+
+            <div class="cart-checkout-col">
+                <div id="shipping-details">
+                    <div class="shipping-row"><span>Order Total:</span><span>PHP 0.00</span></div>
+                    <div class="shipping-row"><span>Shipping Subtotal:</span><span>FREE</span></div>
+                    <div class="shipping-row shipping-row-total"><span>Total Payment:</span><span>PHP 0.00</span></div>
+                </div>
+
+                <div id="check-outbtn">
+                    <button onclick="processCheckout()">CHECKOUT</button>
+                    <div id="checkout-message"></div>
+                </div>
+            </div>
+        </div>
     </div>
 </div>
-    <!--footer-->
-    <div id="footer">
-        <footer>
-        <h6>© 2026 Petals & Pastry. All rights reserved.</h6>
+
+    <!--Footer Portion-->
+    <footer id="contact" class="site-footer">
+        <div class="site-footer-inner">
+            <div class="site-footer-grid">
+                <div class="site-footer-col-brand">
+                    <p class="site-footer-brand">Petals &amp; Pastry</p>
+                    <p class="site-footer-tagline">
+                        Hand-baked cookies and bespoke floral arrangements crafted daily in Cebu City.
+                    </p>
+                    <ul class="site-footer-contact-list">
+                        <li>
+                            <svg class="site-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Cebu City, Philippines</span>
+                        </li>
+                        <li>
+                            <svg class="site-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <a href="tel:+631111436767" class="site-footer-phone">+63 111 143 6767</a>
+                        </li>
+                        <li>
+                            <svg class="site-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <a href="mailto:petalsnpastries@cit.edu">petalsnpastries@cit.edu</a>
+                        </li>
+                        <li>
+                            <svg class="site-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                            <a href="https://www.instagram.com/petalsnpastry_ceb" target="_blank" rel="noopener noreferrer">@petalsnpastry_ceb</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="site-footer-col-links">
+                    <h3 class="site-footer-heading">Categories</h3>
+                    <ul class="site-footer-links">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#pastries-section">Our Pastries</a></li>
+                        <li><a href="index.html#flowers-section">Our Flowers</a></li>
+                        <li><a href="profile.html#orders">My Orders</a></li>
+                    </ul>
+                </div>
+
+                <div class="site-footer-col-form">
+                    <h3 class="site-footer-heading">Contact Form</h3>
+                    <form class="site-footer-form contact-form">
+                        <div class="site-footer-input-row">
+                            <input type="text" placeholder="Name" aria-label="Name" required>
+                            <input type="tel" placeholder="Phone no." aria-label="Phone number" required>
+                        </div>
+                        <textarea rows="3" placeholder="Message" aria-label="Message"></textarea>
+                        <div class="site-footer-form-row">
+                            <span id="contact-success" class="site-footer-success" style="display:none;">Message sent successfully!</span>
+                            <button type="submit" class="site-footer-submit">Submit</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="site-footer-bottom">
+                <p>© 2026 Petals &amp; Pastry. All rights reserved.</p>
+                <p>Cebu City, Philippines · Cash on Delivery &amp; GCash</p>
+            </div>
+        </div>
     </footer>
-</div>
 
 
 </body>
